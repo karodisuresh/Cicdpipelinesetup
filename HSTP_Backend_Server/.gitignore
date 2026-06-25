@@ -1,7 +1,0 @@
-.env
-/node_modules
-/logs/
-# key.pem
-# cert.pem
-/uploads
-
